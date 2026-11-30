@@ -1,0 +1,2 @@
+archivo,evidencia_id,fecha_obtencion_zona_horaria,sha256,md5,ubicacion,observacion
+No aplica en PF-P2,N/A,2026-11-25T20:00:00+01:00 (Europe/Madrid),No aplica (consulta documental en línea sin archivos locales preservados),No aplica (consulta documental en línea sin archivos locales preservados),N/A,En PF-P2 todas las fuentes son publicaciones web públicas consultadas por URL y registradas con fecha y hora en fuentes.csv y bitacora.csv; conforme a 02-proceso-y-entregas.md se conservan los encabezados y no se inventan hashes de archivos inexistentes.
