@@ -60,8 +60,6 @@ Si vas por detrás del tiempo, **no te saltes las comprobaciones**: un error en 
 
 ## Paso 0 · Preparar el trabajo y conocer la pantalla
 
-⏱ **8 minutos**
-
 1. Actualiza tu *fork*, crea la rama `a05-apellidoNombre` y la carpeta `entregas/apellidoNombre/A05/` con las subcarpetas `capas/`, `exportaciones/` y `evidencias/`. Copia en ella [plantilla-respuesta.md](plantilla-respuesta.md) como `README.md` y [registro-ia.md](registro-ia.md).
 2. Abre el aviso **[#StopRansomware: Akira Ransomware (AA24-109A)](https://www.cisa.gov/news-events/cybersecurity-advisories/aa24-109a)** y baja hasta el apartado **MITRE ATT&CK Tactics and Techniques**. Contiene las tablas 10 a 21, una por táctica, con el nombre de cada técnica, su identificador y el uso que describe. Comprueba en *Version History* que la última versión es la del **13 de noviembre de 2025**.
 3. Abre [ATT&CK Navigator](https://mitre-attack.github.io/attack-navigator/) en un navegador de escritorio actualizado. En la pestaña de ayuda (**?**) figura la versión de Navigator; anótala. La guía se ha preparado con la 5.3.2.
@@ -88,8 +86,6 @@ Abajo a la derecha está la barra **legend**, que abre la leyenda. Con el botón
 
 ## Paso 1 · Abrir la capa base en la versión del aviso
 
-⏱ **5 minutos**
-
 El aviso dice: *«This advisory uses the MITRE ATT&CK® Matrix for Enterprise framework, version 18»*. Navigator ya trabaja con la **versión 20**, publicada el 13 de octubre de 2026. Entre una y otra, la versión 19 dividió la táctica *Defense Evasion* en dos (**Stealth** y **Defense Impairment**) y cambió el identificador de varias técnicas. Si marcases el aviso directamente en la versión 20, algunos identificadores no aparecerían y no sabrías si el error es tuyo o del cambio de versión. Por eso la capa A se construye **en la versión del aviso** y se actualiza después, en el paso 5.
 
 Para ahorrar tiempo, la capa base [datos/A05-base-aviso-v18.json](datos/A05-base-aviso-v18.json) ya tiene marcadas en v18 las 31 técnicas de las tablas 11, 12, 13, 15, 16, 18 y 19, cada una con puntuación 1 y su tabla de origen en el comentario.
@@ -109,8 +105,6 @@ Para ahorrar tiempo, la capa base [datos/A05-base-aviso-v18.json](datos/A05-base
 
 ## Paso 2 · Describir la capa
 
-⏱ **5 minutos**
-
 Una capa sin descripción es un dibujo: nadie sabe qué significa un color. Pulsa **layer settings** y sustituye el nombre y la descripción de la capa base:
 
 | Campo | Contenido |
@@ -123,8 +117,6 @@ Una capa sin descripción es un dibujo: nadie sabe qué significa un color. Puls
 > **Comprobación.** El nombre nuevo aparece en la pestaña de la capa. Al volver a abrir **layer settings**, la descripción, los cuatro metadatos y el enlace siguen ahí.
 
 ## Paso 3 · Completar las cinco tablas que faltan
-
-⏱ **20 minutos**
 
 Te faltan las tablas **10** (*Initial Access*), **14** (*Defense Evasion*), **17** (*Lateral Movement*), **20** (*Exfiltration*) y **21** (*Impact*): **22 filas** en total. Trabaja **una tabla cada vez**, para que cada grupo de técnicas reciba a la vez su puntuación y su comentario con la referencia exacta.
 
@@ -145,8 +137,6 @@ Mientras marcas, **compara el nombre** que da el aviso a cada técnica con el qu
 
 ## Paso 4 · Leyenda, comprobación y exportación de la capa A
 
-⏱ **5 minutos**
-
 1. Pulsa **color setup**. La capa base ya trae el **Scoring Gradient** de blanco a rojo, con **low value** `0` y **high value** `1`: las técnicas con puntuación 1 se ven en rojo y las demás quedan sin color. No lo cambies.
 2. Abre **legend**, pulsa **Add Item** y crea un elemento de color rojo con la etiqueta `Citada en las tablas de AA24-109A`.
 3. Pulsa **expand annotated subtechniques** para ver las subtécnicas marcadas dentro de su técnica principal y haz la captura `evidencias/EV-01.png`.
@@ -162,8 +152,6 @@ Mientras marcas, **compara el nombre** que da el aviso a cada técnica con el qu
 > **Comprobación.** El script indica ATT&CK `18`, **52 técnicas con puntuación 1** (31 de la base y 21 tuyas), descripción, metadatos y leyenda, y todas las técnicas con comentario. Si te salen más de 52, has marcado alguna subtécnica de más: selecciónala y pulsa **clear annotations on selected**.
 
 ## Paso 5 · Actualizar la capa a la versión actual (A20)
-
-⏱ **12 minutos**
 
 Para comparar la capa A con la ficha de ATT&CK, las dos tienen que estar en la misma versión: Navigator **no combina capas de versiones distintas**. Su asistente de actualización te enseña técnica por técnica qué ha cambiado.
 
@@ -191,8 +179,6 @@ Para comparar la capa A con la ficha de ATT&CK, las dos tienen que estar en la m
 
 ## Paso 6 · Traer la ficha de ATT&CK (capa B)
 
-⏱ **5 minutos**
-
 1. Abre la ficha **[G1024 · Akira](https://attack.mitre.org/groups/G1024/)**. Anota en el registro su **Version**, su fecha **Last Modified** y los nombres asociados (*Associated Groups*). Fíjate en que el aviso usa además el nombre Storm-1567, que la ficha no recoge.
 2. Baja hasta **ATT&CK® Navigator Layers**, descarga la capa **Enterprise Layer** y guárdala sin modificar en `capas/original-G1024-enterprise-layer.json`.
 3. En Navigator, pestaña nueva → **Open Existing Layer** → **Upload from local** y elige ese archivo. No aparece el aviso de actualización, porque ya está en la versión 20.
@@ -207,8 +193,6 @@ Para comparar la capa A con la ficha de ATT&CK, las dos tienen que estar en la m
 > **Comprobación.** La capa B está en ATT&CK `20` y tiene **17 técnicas con puntuación 2**. Si el script cuenta más, has puntuado también técnicas principales que en la capa original solo estaban desplegadas: quítales la puntuación.
 
 ## Paso 7 · Comparar las dos fuentes (capa C)
-
-⏱ **13 minutos**
 
 Ahora combinas las puntuaciones. Conviene entender la regla antes de pulsar:
 
@@ -243,8 +227,6 @@ Navigator trata una técnica sin puntuación como `0` **solo si la otra capa sí
 
 ## Paso 8 · Priorizar con las mitigaciones (capas M y D)
 
-⏱ **10 minutos**
-
 El aviso termina con una lista de mitigaciones: *«Prioritize remediating known exploited vulnerabilities»*, *«Maintain offline backups of data»*, *«Segment networks»*… ATT&CK tiene su propio catálogo de mitigaciones (identificadores `M####`) y sabe qué técnicas reduce cada una.
 
 **Capa M · Mitigaciones elegidas**
@@ -273,8 +255,6 @@ El aviso termina con una lista de mitigaciones: *«Prioritize remediating known 
 
 ## Paso 9 · Exportar y comprobar la entrega
 
-⏱ **5 minutos**
-
 1. Con la capa C abierta, **export** → **export single layer to excel** y guárdala como `exportaciones/A05-C-comparacion.xlsx`.
 2. **export** → **render layer to SVG**. En la vista previa, comprueba en **Display Settings** que se muestran la cabecera y la leyenda y pulsa **download svg**. Guárdalo como `exportaciones/A05-C-comparacion.svg`.
 3. Repite el SVG con la capa D (`exportaciones/A05-D-prioridades.svg`).
@@ -283,8 +263,6 @@ El aviso termina con una lista de mitigaciones: *«Prioritize remediating known 
 > **Comprobación final.** En `capas/` tienes `A05-A-aviso-v18.json`, `A05-A20-aviso-v20.json`, `original-G1024-enterprise-layer.json`, `A05-B-attack-g1024.json`, `A05-C-comparacion.json`, `A05-M-mitigaciones.json` y `A05-D-prioridades.json`. En `exportaciones/`, el Excel de C y los SVG de C y D. En `evidencias/`, de `EV-01` a `EV-04`.
 
 ## Después de la sesión · El informe breve
-
-⏱ **30 minutos**
 
 Completa tu copia de la [plantilla](plantilla-respuesta.md). Casi todo sale de lo que ya has hecho: los recuentos del script, tus notas del asistente de actualización y las capas abiertas en Navigator. Antes de escribir una explicación, vuelve a la capa y compruébala: pulsa con el botón derecho sobre una técnica con valor 2 → **view technique** y busca en su ficha el procedimiento atribuido a Akira, con su fuente y su fecha.
 
