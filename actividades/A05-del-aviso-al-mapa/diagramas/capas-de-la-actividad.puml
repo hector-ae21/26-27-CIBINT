@@ -1,0 +1,40 @@
+@startuml
+title A05 · De dónde sale cada capa
+
+skinparam backgroundColor transparent
+skinparam shadowing false
+skinparam defaultFontName Arial
+skinparam roundcorner 14
+skinparam ArrowColor #58595B
+skinparam rectangle {
+  BackgroundColor #E9F6FB
+  BorderColor #0085CF
+  FontColor #3E3E3D
+}
+skinparam file {
+  BackgroundColor #FFFFFF
+  BorderColor #0085CF
+  FontColor #3E3E3D
+}
+
+file "Aviso AA24-109A\n(CISA y socios)\nATT&CK v18" as aviso
+file "Capa base\ntablas 11, 12, 13, 15, 16, 18 y 19\nv18 · 31 técnicas" as base
+file "Ficha G1024 · Akira\n(attack.mitre.org)\nATT&CK v20" as ficha
+
+rectangle "Capa A · Aviso\nv18 · puntuación 1\n52 técnicas" as A
+rectangle "Capa A20 · Aviso\nactualizada a v20" as A20
+rectangle "Capa B · ATT&CK\nv20 · puntuación 2" as B
+rectangle "Capa C · Comparación\nexpresión a + b\n1 = solo aviso · 2 = solo ATT&CK · 3 = ambas\nmetadatos Tema 5" as C
+rectangle "Capa M · Mitigaciones\ntres medidas del aviso" as M
+rectangle "Capa D · Prioridades\nqué técnicas de C\nquedan sin cubrir" as D
+
+base --> A : abrir sin actualizar
+aviso --> A : marcar las tablas\n10, 14, 17, 20 y 21
+A --> A20 : asistente de\nactualización
+ficha --> B : descargar la capa\ny abrirla
+A20 --> C
+B --> C
+C --> D
+M --> D
+
+@enduml

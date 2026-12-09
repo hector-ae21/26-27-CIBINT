@@ -1,0 +1,357 @@
+{
+  "name": "A05 · base · AA24-109A, tablas 11, 12, 13, 15, 16, 18 y 19 (ATT&CK v18)",
+  "versions": {
+    "attack": "18",
+    "navigator": "5.3.2",
+    "layer": "4.5"
+  },
+  "domain": "enterprise-attack",
+  "description": "Capa de partida de la A05. Contiene las técnicas de las tablas 11, 12, 13, 15, 16, 18 y 19 del aviso AA24-109A (versión del 13 de noviembre de 2025), con puntuación 1 y la tabla de origen en el comentario. Las tablas 10, 14, 17, 20 y 21 se añaden en la actividad.",
+  "filters": {
+    "platforms": [
+      "Windows",
+      "Linux",
+      "macOS",
+      "Network",
+      "PRE",
+      "Containers",
+      "IaaS",
+      "SaaS",
+      "Office Suite",
+      "Identity Provider",
+      "ESXi"
+    ]
+  },
+  "sorting": 0,
+  "layout": {
+    "layout": "side",
+    "aggregateFunction": "average",
+    "showID": true,
+    "showName": true,
+    "showAggregateScores": false,
+    "countUnscored": false,
+    "expandedSubtechniques": "none"
+  },
+  "hideDisabled": false,
+  "techniques": [
+    {
+      "techniqueID": "T1059.001",
+      "score": 1,
+      "comment": "AA24-109A · tabla 11 (Execution)",
+      "enabled": true,
+      "metadata": [],
+      "links": [],
+      "showSubtechniques": false
+    },
+    {
+      "techniqueID": "T1059.003",
+      "score": 1,
+      "comment": "AA24-109A · tabla 11 (Execution)",
+      "enabled": true,
+      "metadata": [],
+      "links": [],
+      "showSubtechniques": false
+    },
+    {
+      "techniqueID": "T1059.005",
+      "score": 1,
+      "comment": "AA24-109A · tabla 11 (Execution)",
+      "enabled": true,
+      "metadata": [],
+      "links": [],
+      "showSubtechniques": false
+    },
+    {
+      "techniqueID": "T1569.002",
+      "score": 1,
+      "comment": "AA24-109A · tabla 11 (Execution)",
+      "enabled": true,
+      "metadata": [],
+      "links": [],
+      "showSubtechniques": false
+    },
+    {
+      "techniqueID": "T1098",
+      "score": 1,
+      "comment": "AA24-109A · tabla 12 (Persistence)",
+      "enabled": true,
+      "metadata": [],
+      "links": [],
+      "showSubtechniques": false
+    },
+    {
+      "techniqueID": "T1136.001",
+      "score": 1,
+      "comment": "AA24-109A · tabla 12 (Persistence)",
+      "enabled": true,
+      "metadata": [],
+      "links": [],
+      "showSubtechniques": false
+    },
+    {
+      "techniqueID": "T1136.002",
+      "score": 1,
+      "comment": "AA24-109A · tabla 12 (Persistence)",
+      "enabled": true,
+      "metadata": [],
+      "links": [],
+      "showSubtechniques": false
+    },
+    {
+      "techniqueID": "T1068",
+      "score": 1,
+      "comment": "AA24-109A · tabla 13 (Privilege Escalation)",
+      "enabled": true,
+      "metadata": [],
+      "links": [],
+      "showSubtechniques": false
+    },
+    {
+      "techniqueID": "T1003",
+      "score": 1,
+      "comment": "AA24-109A · tabla 15 (Credential Access)",
+      "enabled": true,
+      "metadata": [],
+      "links": [],
+      "showSubtechniques": true
+    },
+    {
+      "techniqueID": "T1003.001",
+      "score": 1,
+      "comment": "AA24-109A · tabla 15 (Credential Access)",
+      "enabled": true,
+      "metadata": [],
+      "links": [],
+      "showSubtechniques": false
+    },
+    {
+      "techniqueID": "T1003.002",
+      "score": 1,
+      "comment": "AA24-109A · tabla 15 (Credential Access)",
+      "enabled": true,
+      "metadata": [],
+      "links": [],
+      "showSubtechniques": false
+    },
+    {
+      "techniqueID": "T1003.003",
+      "score": 1,
+      "comment": "AA24-109A · tabla 15 (Credential Access)",
+      "enabled": true,
+      "metadata": [],
+      "links": [],
+      "showSubtechniques": false
+    },
+    {
+      "techniqueID": "T1110",
+      "score": 1,
+      "comment": "AA24-109A · tabla 15 (Credential Access)",
+      "enabled": true,
+      "metadata": [],
+      "links": [],
+      "showSubtechniques": true
+    },
+    {
+      "techniqueID": "T1110.003",
+      "score": 1,
+      "comment": "AA24-109A · tabla 15 (Credential Access)",
+      "enabled": true,
+      "metadata": [],
+      "links": [],
+      "showSubtechniques": false
+    },
+    {
+      "techniqueID": "T1555",
+      "score": 1,
+      "comment": "AA24-109A · tabla 15 (Credential Access)",
+      "enabled": true,
+      "metadata": [],
+      "links": [],
+      "showSubtechniques": true
+    },
+    {
+      "techniqueID": "T1555.003",
+      "score": 1,
+      "comment": "AA24-109A · tabla 15 (Credential Access)",
+      "enabled": true,
+      "metadata": [],
+      "links": [],
+      "showSubtechniques": false
+    },
+    {
+      "techniqueID": "T1555.004",
+      "score": 1,
+      "comment": "AA24-109A · tabla 15 (Credential Access)",
+      "enabled": true,
+      "metadata": [],
+      "links": [],
+      "showSubtechniques": false
+    },
+    {
+      "techniqueID": "T1016",
+      "score": 1,
+      "comment": "AA24-109A · tabla 16 (Discovery)",
+      "enabled": true,
+      "metadata": [],
+      "links": [],
+      "showSubtechniques": false
+    },
+    {
+      "techniqueID": "T1018",
+      "score": 1,
+      "comment": "AA24-109A · tabla 16 (Discovery)",
+      "enabled": true,
+      "metadata": [],
+      "links": [],
+      "showSubtechniques": false
+    },
+    {
+      "techniqueID": "T1046",
+      "score": 1,
+      "comment": "AA24-109A · tabla 16 (Discovery)",
+      "enabled": true,
+      "metadata": [],
+      "links": [],
+      "showSubtechniques": false
+    },
+    {
+      "techniqueID": "T1057",
+      "score": 1,
+      "comment": "AA24-109A · tabla 16 (Discovery)",
+      "enabled": true,
+      "metadata": [],
+      "links": [],
+      "showSubtechniques": false
+    },
+    {
+      "techniqueID": "T1069.001",
+      "score": 1,
+      "comment": "AA24-109A · tabla 16 (Discovery)",
+      "enabled": true,
+      "metadata": [],
+      "links": [],
+      "showSubtechniques": false
+    },
+    {
+      "techniqueID": "T1069.002",
+      "score": 1,
+      "comment": "AA24-109A · tabla 16 (Discovery)",
+      "enabled": true,
+      "metadata": [],
+      "links": [],
+      "showSubtechniques": false
+    },
+    {
+      "techniqueID": "T1082",
+      "score": 1,
+      "comment": "AA24-109A · tabla 16 (Discovery)",
+      "enabled": true,
+      "metadata": [],
+      "links": [],
+      "showSubtechniques": false
+    },
+    {
+      "techniqueID": "T1087.002",
+      "score": 1,
+      "comment": "AA24-109A · tabla 16 (Discovery)",
+      "enabled": true,
+      "metadata": [],
+      "links": [],
+      "showSubtechniques": false
+    },
+    {
+      "techniqueID": "T1482",
+      "score": 1,
+      "comment": "AA24-109A · tabla 16 (Discovery)",
+      "enabled": true,
+      "metadata": [],
+      "links": [],
+      "showSubtechniques": false
+    },
+    {
+      "techniqueID": "T1560.001",
+      "score": 1,
+      "comment": "AA24-109A · tabla 18 (Collection)",
+      "enabled": true,
+      "metadata": [],
+      "links": [],
+      "showSubtechniques": false
+    },
+    {
+      "techniqueID": "T1090",
+      "score": 1,
+      "comment": "AA24-109A · tabla 19 (Command and Control)",
+      "enabled": true,
+      "metadata": [],
+      "links": [],
+      "showSubtechniques": false
+    },
+    {
+      "techniqueID": "T1105",
+      "score": 1,
+      "comment": "AA24-109A · tabla 19 (Command and Control)",
+      "enabled": true,
+      "metadata": [],
+      "links": [],
+      "showSubtechniques": false
+    },
+    {
+      "techniqueID": "T1219",
+      "score": 1,
+      "comment": "AA24-109A · tabla 19 (Command and Control)",
+      "enabled": true,
+      "metadata": [],
+      "links": [],
+      "showSubtechniques": false
+    },
+    {
+      "techniqueID": "T1572",
+      "score": 1,
+      "comment": "AA24-109A · tabla 19 (Command and Control)",
+      "enabled": true,
+      "metadata": [],
+      "links": [],
+      "showSubtechniques": false
+    },
+    {
+      "techniqueID": "T1059",
+      "showSubtechniques": true
+    },
+    {
+      "techniqueID": "T1569",
+      "showSubtechniques": true
+    },
+    {
+      "techniqueID": "T1136",
+      "showSubtechniques": true
+    },
+    {
+      "techniqueID": "T1069",
+      "showSubtechniques": true
+    },
+    {
+      "techniqueID": "T1087",
+      "showSubtechniques": true
+    },
+    {
+      "techniqueID": "T1560",
+      "showSubtechniques": true
+    }
+  ],
+  "gradient": {
+    "colors": [
+      "#ffffff",
+      "#e34a33"
+    ],
+    "minValue": 0,
+    "maxValue": 1
+  },
+  "legendItems": [],
+  "metadata": [],
+  "links": [],
+  "showTacticRowBackground": false,
+  "tacticRowBackground": "#dddddd",
+  "selectTechniquesAcrossTactics": true,
+  "selectSubtechniquesWithParent": false,
+  "selectVisibleTechniques": false
+}
