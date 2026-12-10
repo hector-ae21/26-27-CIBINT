@@ -1,0 +1,30 @@
+Fuente: F-02 · INCIBE-CERT (Bitácora de ciberseguridad)
+URL: https://www.incibe.es/incibe-cert/publicaciones/bitacora-de-seguridad/air-europa-sufre-un-ciberataque-y-pide-sus-clientes-que-cancelen-su
+Fecha de publicación: 2023-10-30 (Actualización: 2024-03-22)
+Fecha de preservación: 2026-12-09T09:10:00+01:00 (Europe/Madrid)
+Nota de minimización: Copia textual del aviso público institucional sin datos personales.
+========================================================================
+
+Air Europa sufre un ciberataque y pide a sus clientes que cancelen su tarjeta de crédito
+Fecha de publicación 30/10/2023
+
+10/10/2023
+Air Europa detectó un incidente de seguridad de un acceso no autorizado que puso en riesgo los datos de las tarjetas bancarias de sus clientes y habría afectado al entorno de pagos con el que se gestionan las compras a través de la web.
+
+Tras este suceso, varios usuarios recibieron un correo de la empresa avisando y recomendando cancelar la tarjeta para evitar cargos no autorizados u otros fraudes. Los datos robados han sido: el número de tarjeta, la fecha de caducidad y el código de seguridad (CVV).
+
+La aerolínea asegura que la aplicación del protocolo establecido en su plan de respuesta ha permitido bloquear la brecha de seguridad y prevenir la filtración de nuevos datos. Según ha explicado, en estos momentos todos sus sistemas funcionan con total normalidad y garantizan la seguridad de la operativa.
+
+[Actualización 22/03/2024]
+Air Europa ha emitido un nuevo comunicado a sus clientes para informarles, que durante al análisis técnico posterior al ciberataque ocurrido en octubre 2023, la aerolínea ha identificado que se podrían haber filtrado datos personales de algunos de sus clientes y/o pasajeros.
+
+Los datos de carácter personal que, según el comunicado enviado el 21 de marzo 2024, se habrían filtrado son los siguientes: nombre y apellidos, DNI o pasaporte, código de viajero frecuente del programa Suma, dirección postal, fecha de nacimiento, teléfono, correo electrónico y nacionalidad.
+
+Desde la aerolínea afirman no haber tenido constancia de que se haya llevado a cabo ningún uso fraudulento de la información filtrada.
+
+Referencias recogidas en la ficha:
+- 10/10/2023 · elconfidencial.com · Air Europa sufre un ciberataque y pide a sus clientes que cancelen su tarjeta de crédito
+- 10/10/2023 · xataka.com · Air Europa sufre un ciberataque y pide a sus clientes que cancelen sus tarjetas de crédito
+- 10/10/2023 · lavanguardia.com · Air Europa sufre un ciberataque y pide a sus clientes que cancelen sus tarjetas bancarias
+- 10/10/2023 · elpais.com · Air Europa sufre un ciberataque y pide a sus clientes que cancelen las tarjetas de crédito
+- 11/10/2023 · incibe.es · [Actualización 22/03/2024] Air Europa informa de un ciberataque y comunica a sus clientes cancelar su tarjeta bancaria
