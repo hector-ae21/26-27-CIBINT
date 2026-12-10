@@ -1,0 +1,22 @@
+Fuente: F-07 · Xataka (Javier Márquez)
+URL: https://www.xataka.com/seguridad/air-europa-avisa-que-estos-datos-personales-sus-clientes-pueden-haberse-filtrado-esto-que-sabemos-incidente
+Fecha de publicación: 2024-03-21
+Fecha de preservación: 2026-12-09T09:20:00+01:00 (Europe/Madrid)
+Nota de minimización: Extracto textual editorial sin sección de comentarios de usuarios ni datos personales de terceros.
+========================================================================
+
+Air Europa avisa que estos datos personales de sus clientes pueden haberse filtrado: esto es lo que sabemos del incidente
+Nombres, apellidos, números de DNI o pasaporte, entre otros, estarían alcanzados por la filtración
+La aerolínea pide a los clientes prestar atención a posibles ataques de phishing. 2 comentarios Facebook Twitter Flipboard E-mail 2024-03-21T23:05:18Z
+Javier Marquez Editor - Tech
+Javier Marquez Editor - Tech Linkedin twitter 3823 publicaciones de Javier Marquez
+En octubre del año pasado Air Europa sufrió un ciberataque que aparentemente comprometió su entorno de pagos . Tras el incidente, la aerolínea pidió de inmediato a sus clientes que cancelaran sus tarjetas de crédito ante el posible escenario de una filtración de datos.
+Han pasado varios meses, pero el hackeo ha vuelto a aparecer en escena. La firma con sede en Lluchmayor, Mallorca, detectado durante al análisis técnico posterior al ciberataque que se podría haber filtrado cierta información personal de algunos de sus pasajeros.
+Un mail a los posibles afectados
+“La información recabada indica que, como consecuencia, se habría podido producir una filtración de datos personales de clientes y/o pasajeros entre los que podrían encontrarse los suyos”, se puede leer en un correo recibido por algunos clientes este jueves a última hora.
+El texto del mensaje señala que entre los datos aparentemente comprometidos se encuentran: nombre y apellidos; DNI o pasaporte; código de viajero frecuente del programa Suma; dirección postal; fecha de nacimiento; teléfono; correo electrónico y nacionalidad.
+Air Europa señala que no tiene constancia de que tales datos pudieran haber sido utilizados para fines fraudulentos y que, en caso de que sucediera, los inconvenientes serían “limitados”. En cualquier caso, llama prestar atención a posibles ataques de phishing.
+Basándose en los consejos de organismos especializados en ciberseguridad recomiendan prestar atención a comunicaciones sospechosas que provengan de direcciones de correo poco fiables o que utilicen lenguaje con errores gramaticales y ortográficos.
+También piden no descargar ni abrir archivos de fuente no confiables, no abrir enlaces incluidos en comunicaciones de fuentes desconocidas , no contestar mensajes sospechosos y, al menos una vez al año, cambiar las credenciales de acceso de cuentas y perfiles digitales.
+El correo electrónico también recuerda que Air Europa nunca pedirá a sus clientes que compartan por mail contraseñas u otros datos confidenciales. Se trata de una recomendación que podemos aplicar de manera general para evitar caer en ciberestafas y otras amenazas.
+Las filtraciones de datos personas de clientes o usuarios de diferente plataforma es una realidad. Sin embargo, las compañías que los almacenan tienen una responsabilidad que vas más allá de la forma en la que los tratan: también deben protegerlos de los ciberdelincuentes.
